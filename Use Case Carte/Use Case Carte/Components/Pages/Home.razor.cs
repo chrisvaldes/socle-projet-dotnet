@@ -1,4 +1,5 @@
-using Microsoft.AspNetCore.Components;
+﻿using Microsoft.AspNetCore.Components;
+using Microsoft.JSInterop;
 using Use_Case_Carte.Services;
 using Use_Case_Carte.Models.Auth;
 using Use_Case_Carte.Components.Route;
@@ -15,6 +16,9 @@ public partial class Home : ComponentBase
 
     [Inject]
     private NavigationService NavigationService { get; set; } = default!;
+
+    [Inject]
+    private IJSRuntime JS { get; set; } = default!;
 
     protected LoginRequest loginRequest = new();
 
@@ -35,6 +39,10 @@ public partial class Home : ComponentBase
             if (result.Success)
             {
                 NavigationService.GoHome();
+
+                // Quick fix : forcer un rechargement complet pour réinitialiser les scripts client (sidebar, simplebar, defaultmenu...)
+                // Remarque : remplacez par une réinitialisation JS propre si vous implémentez la fonction reinitUi (recommandé ci‑dessous).
+                await JS.InvokeVoidAsync("eval", "setTimeout(function(){ location.reload(); }, 50);");
             }
             else
             {
