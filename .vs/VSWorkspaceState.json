@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\API",
+    "\\API\\API",
+    "\\API\\API\\Domain",
+    "\\API\\API\\Modules",
+    "\\API\\API\\Modules\\Auth",
+    "\\API\\API\\Modules\\Auth\\Controllers",
+    "\\Use Case Carte",
+    "\\Use Case Carte\\Use Case Carte",
+    "\\Use Case Carte\\Use Case Carte\\Properties"
+  ],
+  "SelectedNode": "\\Use Case Carte\\Use Case Carte\\Properties\\launchSettings.json",
+  "PreviewInSolutionExplorer": false
+}

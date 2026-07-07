@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin_dev\\source\\repos\\projet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\_Imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Frontend\\Frontend\\Components\\_Imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\Routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Frontend\\Frontend\\Components\\Routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\App.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Frontend\\Frontend\\Components\\App.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Frontend\\Frontend\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\Pages\\Home.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Frontend\\Frontend\\Components\\Pages\\Home.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Frontend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Frontend\\Frontend\\Frontend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\Pages\\Home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Frontend\\Frontend\\Components\\Pages\\Home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Frontend\\Frontend\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "Frontend\\Frontend\\Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\Routes.razor",
+              "RelativeToolTip": "Frontend\\Frontend\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-07T10:46:35.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\App.razor",
+              "RelativeDocumentMoniker": "Frontend\\Frontend\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\App.razor",
+              "RelativeToolTip": "Frontend\\Frontend\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-07T10:46:15.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Program.cs",
+              "RelativeDocumentMoniker": "Frontend\\Frontend\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Program.cs",
+              "RelativeToolTip": "Frontend\\Frontend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T10:44:16.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "Frontend\\Frontend\\Components\\_Imports.razor",
+              "ToolTip": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\_Imports.razor",
+              "RelativeToolTip": "Frontend\\Frontend\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-07T10:43:38.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Frontend.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Frontend.csproj",
+              "RelativeDocumentMoniker": "Frontend\\Frontend\\Frontend.csproj",
+              "ToolTip": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Frontend.csproj",
+              "RelativeToolTip": "Frontend\\Frontend\\Frontend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-07T10:41:32.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Frontend\\Frontend\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Frontend\\Frontend\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwDIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-07T10:19:25.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.razor.cs",
+              "DocumentMoniker": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\Pages\\Home.razor.cs",
+              "RelativeDocumentMoniker": "Frontend\\Frontend\\Components\\Pages\\Home.razor.cs",
+              "ToolTip": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Components\\Pages\\Home.razor.cs",
+              "RelativeToolTip": "Frontend\\Frontend\\Components\\Pages\\Home.razor.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T10:19:24.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Frontend\\Frontend\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Admin_dev\\source\\repos\\projet\\Frontend\\Frontend\\Services\\AuthService.cs",
+              "RelativeToolTip": "Frontend\\Frontend\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T10:19:10.979Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
