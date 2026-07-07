@@ -1,6 +1,8 @@
 ﻿@{
-    var currentController = ViewContext.RouteData.Values["controller"]?.ToString();
-    var currentAction = ViewContext.RouteData.Values["action"]?.ToString();
+    // var currentController = ViewContext.RouteData.Values["controller"]?.ToString();
+    // var currentAction = ViewContext.RouteData.Values["action"]?.ToString();
+    var currentController = " ";
+    var currentAction = " ";
 }
 
 <!-- Start::main-sidebar-header -->
@@ -80,7 +82,7 @@
 
                                         <li class="slide">
 
-                                            <a href="@Url.Action("Index", "Home")"
+                                            <a href="@Route.Dashboard"
                                                class="side-menu__item @(currentController == "Home" && currentAction == "Index" ? "active" : "")">
 
                                                 Dashboard
@@ -125,7 +127,7 @@
 
                                         <li class="slide">
 
-                                            <a href="@Url.Action("NewProfil", "Profil")"
+                                            <a href="@Route.Profils"
                                                class="side-menu__item @(currentController == "Profil" && currentAction == "NewProfil" ? "active open" : "")">
 
                                                 Liste des Profils
@@ -186,7 +188,7 @@
 
                                         <li class="slide">
 
-                                            <a href="@Url.Action("Index", "ManqueAGagner")"
+                                            <a href="@Route.GestionMAG"
                                                class="side-menu__item @(currentController == "ManqueAGagner" ? "active" : "")">
 
                                                 Traiter Nouveau MAG
@@ -196,7 +198,7 @@
                                         </li>
                                         <li class="slide">
 
-                                            <a href="@Url.Action("Index", "CartesClient")"
+                                            <a href="@Route.DetailFacturation"
                                                class="side-menu__item @(currentController == "CartesClient" ? "active" : "")">
 
                                                 Détail MAG client

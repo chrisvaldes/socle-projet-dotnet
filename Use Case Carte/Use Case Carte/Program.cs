@@ -1,6 +1,7 @@
 using Use_Case_Carte.Components;
 using Use_Case_Carte.Services;
 using Blazored.LocalStorage;
+using Use_Case_Carte.Components.Route;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,6 +11,7 @@ builder.Services.AddRazorComponents()
 
 // Enregistrer les services
 builder.Services.AddScoped<AuthService>();
+builder.Services.AddScoped<NavigationService>();
 builder.Services.AddBlazoredLocalStorage();
 builder.Services.AddScoped(sp => new HttpClient { BaseAddress = new Uri("http://localhost:5229/") });
 

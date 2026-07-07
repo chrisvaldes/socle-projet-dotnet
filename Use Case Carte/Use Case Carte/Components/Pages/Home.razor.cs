@@ -1,7 +1,9 @@
 using Microsoft.AspNetCore.Components;
 using Use_Case_Carte.Services;
 using Use_Case_Carte.Models.Auth;
+using Use_Case_Carte.Components.Route;
 namespace Use_Case_Carte.Components.Pages;
+
 
 public partial class Home : ComponentBase
 {
@@ -10,6 +12,9 @@ public partial class Home : ComponentBase
 
     [Inject]
     private NavigationManager Navigation { get; set; } = default!;
+
+    [Inject]
+    private NavigationService NavigationService { get; set; } = default!;
 
     protected LoginRequest loginRequest = new();
 
@@ -29,7 +34,7 @@ public partial class Home : ComponentBase
 
             if (result.Success)
             {
-                Navigation.NavigateTo("/dashboard");
+                NavigationService.GoHome();
             }
             else
             {

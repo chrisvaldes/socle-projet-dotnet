@@ -31,6 +31,18 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dExvZ2luLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Pages/Dashboard/Dashboard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xEYXNoYm9hcmRcRGFzaGJvYXJkLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Pages/GestionMAG/DetailReclamation/DetailReclamation.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xHZXN0aW9uTUFHXERldGFpbFJlY2xhbWF0aW9uXERldGFpbFJlY2xhbWF0aW9uLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Pages/GestionMAG/TraiterMAG/TraiterMag.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xHZXN0aW9uTUFHXFRyYWl0ZXJNQUdcVHJhaXRlck1hZy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Pages/Home.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
@@ -39,8 +51,24 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xOb3RGb3VuZC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Pages/Profils/Profil.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQcm9maWxzXFByb2ZpbC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Routes.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Skeletor/Aside.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTa2VsZXRvclxBc2lkZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Skeletor/Footer.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTa2VsZXRvclxGb290ZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Skeletor/Header.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTa2VsZXRvclxIZWFkZXIucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/_Imports.razor]
@@ -58,15 +86,3 @@ build_metadata.AdditionalFiles.CssScope = b-ftcrkoicqg
 [C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Layout/ReconnectModal.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUmVjb25uZWN0TW9kYWwucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-r2f2ppjcxf
-
-[C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Skeletor/Aside.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTa2VsZXRvclxBc2lkZS5jc2h0bWw=
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Skeletor/Footer.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTa2VsZXRvclxGb290ZXIuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 
-
-[C:/Users/Admin_dev/source/repos/projet/Use Case Carte/Use Case Carte/Components/Skeletor/Header.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTa2VsZXRvclxIZWFkZXIuY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 

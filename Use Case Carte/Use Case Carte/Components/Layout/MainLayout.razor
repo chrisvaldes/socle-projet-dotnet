@@ -1,23 +1,41 @@
-﻿@inherits LayoutComponentBase
+﻿    @inherits LayoutComponentBase
+    @using Use_Case_Carte.Components.Skeletor
 
-<div class="page">
-    <div class="sidebar">
-        <NavMenu />
-    </div>
+    <div class="page">
+        <!-- app-header -->
+        <header class="app-header sticky sticky-pin" id="header">
+            <Header />
+        </header>
+        <!-- /app-header -->
 
-    <main>
-        <div class="top-row px-4">
-            <a href="https://learn.microsoft.com/aspnet/core/" target="_blank">About</a>
+        <!-- Start::app-sidebar -->
+        <aside class="app-sidebar sticky sticky-pin" id="sidebar">
+            <Aside />
+        </aside>
+        <!-- End::app-sidebar -->
+
+        <!-- Start::app-content -->
+        <div class="main-content app-content">
+            <div class="container-fluid">
+                <!-- Loader local -->
+                <div id="contentLoader" class="loader-overlay content-loader" style="display:none;">
+                    <div class="loader-container">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+
+                <!-- Contenu -->
+                <div id="pageContent">
+                    <main role="main" class="pb-3">
+                        @Body
+                    </main>
+                </div>
+            </div>
         </div>
+        <!-- End::app-content -->
 
-        <article class="content px-4">
-            @Body
-        </article>
-    </main>
-</div>
-
-<div id="blazor-error-ui" data-nosnippet>
-    An unhandled error has occurred.
-    <a href="." class="reload">Reload</a>
-    <span class="dismiss">🗙</span>
-</div>
+        <!-- Footer -->
+        <footer class="app-footer">
+            <Footer />
+        </footer>
+    </div>

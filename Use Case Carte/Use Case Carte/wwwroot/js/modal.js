@@ -1,5 +1,5 @@
-﻿ 
-// ----- Form helper functions (kept global) -----
+﻿/* fichier amélioré pour ouverture/fermeture modals avec Bootstrap si disponible,
+   fallback propre si Bootstrap absent */
 
 const mapProfil = {
     0: "SUPER_ADMIN",
@@ -7,12 +7,12 @@ const mapProfil = {
     2: "MON_OFFICER",
     3: "MON_MANAGER",
     4: "COMPTABLE"
-
 };
+
 function showToast(message, type) {
     try {
         const modal = document.getElementById("createProfileModal");
-        if (modal) modal.style.display = "none";
+        if (modal) hideModal(modal);
 
         const toastBody = document.getElementById("toastBody");
         if (toastBody) toastBody.textContent = message || "";
@@ -95,6 +95,48 @@ if (profilLink) {
     });
 }
 
+/* Helpers pour modals : utilise Bootstrap si dispo sinon fallback */
+function createBackdrop() {
+    const backdrop = document.createElement('div');
+    backdrop.className = 'modal-backdrop fade show';
+    backdrop.setAttribute('data-generated', 'true');
+    document.body.appendChild(backdrop);
+}
+
+function removeGeneratedBackdrops() {
+    document.querySelectorAll('div.modal-backdrop[data-generated="true"]').forEach(el => el.remove());
+}
+
+function showModal(el) {
+    if (!el) return;
+    if (window.bootstrap && bootstrap.Modal) {
+        const instance = bootstrap.Modal.getOrCreateInstance(el, {});
+        instance.show();
+    } else {
+        // fallback minimal
+        el.style.display = 'block';
+        el.classList.add('show');
+        el.setAttribute('aria-modal', 'true');
+        el.removeAttribute('aria-hidden');
+        // ajouter backdrop si aucun n'existe
+        if (!document.querySelector('.modal-backdrop')) createBackdrop();
+    }
+}
+
+function hideModal(el) {
+    if (!el) return;
+    if (window.bootstrap && bootstrap.Modal) {
+        const instance = bootstrap.Modal.getOrCreateInstance(el);
+        try { instance.hide(); } catch (e) { /* safe */ }
+    } else {
+        el.style.display = 'none';
+        el.classList.remove('show');
+        el.setAttribute('aria-hidden', 'true');
+        removeGeneratedBackdrops();
+    }
+}
+
+/* Fonctions AJAX / handlers existants (inchangés) */
 function LoginAsync(event) {
     event.preventDefault();
     toggleOnLoaderAndToast();
@@ -188,7 +230,7 @@ async function SaveMag(event) {
 
         const response = await fetch("/ManqueAGagner/ProcessMagFiles", {
             method: "POST",
-            body: formData  
+            body: formData
         });
 
         if (!response.ok) {
@@ -211,7 +253,7 @@ async function SaveMag(event) {
         showToast("Erreur : " + error.message, "danger");
     }
 }
- 
+
 function saveProfil(event) {
     event.preventDefault();
     toggleOnLoaderAndToast();
@@ -251,49 +293,40 @@ function saveProfil(event) {
         });
 }
 
-// ----- End form helpers -----
-
 // DOM-ready modal logic
 document.addEventListener('DOMContentLoaded', () => {
-    // Récupération des éléments de la page
     const modal = document.getElementById("createProfileModal");
     const openBtn = document.getElementById("openProfileModalBtn");
-    const closeBtn = document.getElementById("closeModalBtn");
 
-    const magBtn = document.getElementById("openMagModalBtn")
-    const openMagModal = document.getElementById("createMagModal")
-    const saveMag = document.getElementById("submitMagBtn");
+    const magBtn = document.getElementById("openMagModalBtn");
+    const openMagModal = document.getElementById("createMagModal");
 
-    // Sélectionner tous les boutons Cancel 
+    // Sélectionner tous les boutons Cancel
     const cancelButtons = document.querySelectorAll(".cancelBtn");
 
     // modal update
     const updateModal = document.getElementById("updateProfileModal");
     const openUpdateBtns = document.querySelectorAll(".openUpdateProfileModalBtn");
-    //const closeUpdateModalBtn = document.getElementById("closeUpdateModalBtn");
-    //const cancelUpdateModalBtn = document.getElementById("cancelUpdateBtn");
 
     // modal alert / suppression
     const modalAlert = document.getElementById("openAlertParameter");
-    const deleteProfilBtn = document.getElementById("deleteProfilBtn");
+    const deleteProfilBtn = document.getElementById("deleteProfilBtn");                             
 
-    // Helper to hide all modals
     function hideAllModals() {
-        if (modal) modal.style.display = "none";
-        if (updateModal) updateModal.style.display = "none";
-        if (modalAlert) modalAlert.style.display = "none";
-        if (openMagModal) openMagModal.style.display = "none";
+        if (modal) hideModal(modal);
+        if (updateModal) hideModal(updateModal);
+        if (modalAlert) hideModal(modalAlert);
+        if (openMagModal) hideModal(openMagModal);
     }
 
     // Ouvrir le modal principal
     if (openBtn && modal) {
-        openBtn.addEventListener('click', () => { modal.style.display = 'block'; });
+        openBtn.addEventListener('click', () => { showModal(modal); });
     }
 
     if (magBtn && openMagModal) {
-        magBtn.addEventListener('click', () => { openMagModal.style.display = 'block'; });
+        magBtn.addEventListener('click', () => { showModal(openMagModal); });
     }
-
 
     // Fermer avec les boutons cancel (tous)
     if (cancelButtons && cancelButtons.length) {
@@ -310,18 +343,14 @@ document.addEventListener('DOMContentLoaded', () => {
         if (modal && target === modal) hideAllModals();
         if (updateModal && target === updateModal) hideAllModals();
         if (modalAlert && target === modalAlert) hideAllModals();
-        if (openMagModal && target === openMagModal) hideAllModals(); 
+        if (openMagModal && target === openMagModal) hideAllModals();
     });
-
-
 
     // Suppression: écouteur sur le bouton delete (si présent)
     if (deleteProfilBtn) {
         deleteProfilBtn.addEventListener("click", function (event) {
             event.preventDefault();
-
-            const id = this.getAttribute("data-id"); // Récupérer l'ID stocké
-
+            const id = this.getAttribute("data-id");
             fetch(`/Profil/DeleteProfil/${id}`, {
                 method: "DELETE",
                 credentials: 'same-origin',
@@ -336,9 +365,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 })
                 .then(result => {
                     if (result.success) {
-                        // suppose showToast existe globalement
                         showToast(result.message, "success");
-                        if (modalAlert) modalAlert.style.display = "none";
+                        if (modalAlert) hideModal(modalAlert);
                         setTimeout(() => { location.reload(); }, 1000);
                     } else {
                         showToast(result.message, "warning");
@@ -356,7 +384,6 @@ document.addEventListener('DOMContentLoaded', () => {
             btn.addEventListener("click", function () {
                 const id = this.getAttribute("data-id");
 
-                // Charger les données depuis le serveur
                 fetch(`/Profil/GetProfil/${id}`, {
                     credentials: 'same-origin',
                     headers: {
@@ -375,31 +402,29 @@ document.addEventListener('DOMContentLoaded', () => {
                         return response.json();
                     })
                     .then(result => {
-                        if (!result) return; // cas où redirect a eu lieu
+                        if (!result) return;
                         if (!result.success) {
                             alert(result.message);
                             return;
                         }
 
                         const profil = result.data || {};
-  
 
-                        // Remplir le formulaire si les éléments existent
                         const setIfExists = (id, value) => {
                             const el = document.getElementById(id);
                             if (el) el.value = value ?? '';
-                        }; 
+                        };
                         setIfExists("profileId", profil.id);
                         setIfExists("Username", profil.username);
-                        setIfExists("Userag", profil.userag); 
+                        setIfExists("Userag", profil.userag);
                         setIfExists("TypeProfileString", mapProfil[profil.typeProfile] || "Inconnu");
                         setIfExists("Status", profil.status);
                         setIfExists("Email", profil.email);
 
-                        // Afficher le modal de mise à jour
-                        if (updateModal) updateModal.style.display = "block";
+                        // Afficher le modal de mise à jour via helper
+                        if (updateModal) showModal(updateModal);
                     })
-                    .catch(err => alert( "Error : " +err.message));
+                    .catch(err => alert("Error : " + err.message));
             });
         });
     }
@@ -407,7 +432,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 async function UpdateProfil(event) {
-    event.preventDefault(); 
+    event.preventDefault();
     toggleOnLoaderAndToast();
 
     let formData = new FormData(event.target);
